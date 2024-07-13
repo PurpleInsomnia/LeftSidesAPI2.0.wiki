@@ -1,11 +1,11 @@
-### How to create a DLC in-game
+# How to create a DLC in-game
 
 Go to the _"DLC"_ via the Main Menu, then click on the button labeled _"Create"._
 
 There, you will title the **folder** for your DLC, after doing so, you can go into `dlc/[your dlc]/meta.json`
 to edit the name, description and color.
 
-# Adding extra stuff
+## Adding extra stuff
 To add credits, simply make a new file in `dlc/[your dlc]/` and title it `credits.txt`
 
 A `150 x 150` icon called `icon.png` may also be used as your DLC's icon.
@@ -37,5 +37,18 @@ For week names: `dlc/[your dlc]/images/story/weeks/[name].png`
 For week bgs: `dlc/[your dlc]/images/story/bgs/[name].png`
 
 
-## 
+## How to save a song/song events
 
+After charting a song, you song should be placed in `dlc/[your dlc]/data/songs/[song name]/` and MUST be called `song.json`
+Song events must be placed in the same folder and must be called `events.json`
+
+## Custom Menus
+
+Custom menus can be made by making a new folder in `dlc/[your dlc]/` called `menus`
+
+If you want to create a custom main menu, create a file called `MainMenuState.hxs` inside the `menus` folder.
+(NOTE: ALWAYS HAVE A WAY TO GET BACK INTO THE DLC MENU!! IF THERE IS NO WAY YOU WILL BE FORCED TO EXIT THE GAME!!!)
+
+(Other important menu names)
+- StoryMenuState
+- FreeplayState
