@@ -52,3 +52,4 @@ If you want to create a custom main menu, create a file called `MainMenuState.hx
 (Other important menu names)
 - StoryMenuState
 - FreeplayState
+- DlcMenuState
